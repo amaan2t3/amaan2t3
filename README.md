@@ -62,8 +62,7 @@ Building modern web applications with clean code, responsive interfaces and prac
 
 ## 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amaan2t3&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
-
+ ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amaan2t3&show_icons=true&theme=github_dark) 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amaan2t3&layout=compact&theme=github_dark&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=amaan2t3&theme=github-dark-blue&hide_border=true)
